@@ -6,7 +6,7 @@ A browser Hangman game: a random word or phrase is picked from one of 16 categor
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-**Live demo:** https://alkeenani.github.io/Hnagman-Game/
+**Live demo:** https://alkeenani.github.io/Hangman-Game/
 
 ![Hangman game screen](docs/screenshot.svg)
 
@@ -33,8 +33,8 @@ A browser Hangman game: a random word or phrase is picked from one of 16 categor
 No dependencies or build step — open `index.html` in a browser, or serve the folder:
 
 ```bash
-git clone https://github.com/alkeenani/Hnagman-Game.git
-cd Hnagman-Game
+git clone https://github.com/alkeenani/Hangman-Game.git
+cd Hangman-Game
 python -m http.server 8000
 # then open http://localhost:8000
 ```
@@ -44,7 +44,7 @@ A word is ready as soon as the page loads; click letters to guess.
 ## Project structure
 
 ```text
-Hnagman-Game/
+Hangman-Game/
 ├── index.html          # Layout: profile, category hint, drawing, keyboard, word slots
 ├── main.css            # Styles, hangman drawing stages, popup, responsive rules
 ├── main.js             # Word bank (16 categories), game logic, sounds, persistence
